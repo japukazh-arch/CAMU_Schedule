@@ -33,6 +33,7 @@ Publish the website in the LocalHost.
 ## PROGRAM :
 ```
 //index.html
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -175,7 +176,7 @@ Publish the website in the LocalHost.
 
 ## OUTPUT:
 
-CAMU_Schedule/Screenshot (75).png
+<img width="1920" height="1080" alt="Screenshot (75)" src="https://github.com/user-attachments/assets/77fad67a-8d75-4958-acd1-a34fe666f134" />
 
 ## RESULT:
 A responsive and visually appealing CAMU Schedule web page using Bootstrap is designed successfully.
